@@ -7,3 +7,8 @@
 4. [Implementación del experimento](S2-Experimento-de-latencia---Implementación)
 
 ## ASR
+[**ASR1 - Latencia**](#)
+
+Yo como Demandante Persona Natural, dado que el sistema esté funcionando correctamente, cuando escojo la opci6n de reservar espacio de parqueadero "on demand", quiero que la reserva queda guardada efectivamente en el sistema. Esto debe suceder en menos de 1 segundo.
+
+**Nota:** El ASR está enlazado con el registro en el tablero de seguimiento.
