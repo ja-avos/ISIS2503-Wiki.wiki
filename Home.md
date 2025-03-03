@@ -23,8 +23,8 @@ Nota: Las reuniones extracurriculares se harán una en el sector de unicentro y 
 
 ### _Indice_
 * #### [Sprints](Sprints)
-    * [Sprint 1](Sprint 1)
-    * [Sprint 2](Sprint 2)
-    * [Sprint 3](Sprint 3)
-    * [Sprint 4](Sprint 4)
+    * [Sprint 1](Sprint-1)
+    * [Sprint 2](Sprint-2)
+    * [Sprint 3](Sprint-3)
+    * [Sprint 4](Sprint-4)
 
