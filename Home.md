@@ -22,7 +22,9 @@ Nombre4 Apellido4  - codigo4
 Nota: Las reuniones extracurriculares se harán una en el sector de unicentro y cedritos.
 
 ### _Indice_
-* #### [Actas de Laboratorio](https://github.com/ISIS2503/ISIS2503_documentacion_arquitectura/wiki/Actas-de-Laboratorio)
-* #### [Documentación de Arquitectura](https://github.com/ISIS2503/ISIS2503_documentacion_arquitectura/wiki/Documentacion-de-Arquitectura)
-* #### [Sprints](https://github.com/ISIS2503/ISIS2503_documentacion_arquitectura/wiki/Sprints)
+* #### [Sprints](Sprints)
+    * [Sprint 1](Sprint 1)
+    * [Sprint 2](Sprint 2)
+    * [Sprint 3](Sprint 3)
+    * [Sprint 4](Sprint 4)
 
