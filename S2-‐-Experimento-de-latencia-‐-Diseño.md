@@ -41,7 +41,55 @@
 </table>
 
 ## Estilos de arquitectura
+<table>
+<thead>
+<tr>
+<th>Estilo</th>
+<th>Argumentación</th>
+<th>Beneficios y desventajas (ASRs)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>Estilo</th>
+<td>Razones</td>
+<td>Pros y cons</td>
+</tr>
+</tbody>
+</table>
 
 ## Tácticas y patrones de arquitectura
+<table>
+<thead>
+<tr>
+<th>Táctica/Patrón</th>
+<th>Descripción</th>
+<th>Beneficios y desventajas (ASRs)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>Táctica o patrón</th>
+<td>Descripción</td>
+<td>Pros y cons</td>
+</tr>
+</tbody>
+</table>
 
 ## Tecnologías y argumentación
+<table>
+<thead>
+<tr>
+<th>Tecnología</th>
+<th>Descripción</th>
+<th>Alternativas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>Tecnología A</th>
+<td>Descripción de la tecnología A</td>
+<td>Tecnología B, tecnología C y tecnología D.</td>
+</tr>
+</tbody>
+</table>
