@@ -1,0 +1,7 @@
+- El ASR está escrito en el formato correcto ("Yo como <fuente>, dado que <ambiente>, cuando <estímulo>, quiero <respuesta>. Esto debe suceder en <medida de respuesta>.")​
+- La historia debe estar estimada por el equipo​
+- El equipo debe tener claro como funcionaría la característica​
+- La historia fue validada usando el modelo INVEST​
+- La historia tiene el alcance necesario para ser cubierto en un sprint​
+- No hay dependencias externas que bloqueen la entrega de la historia​
+- La persona que aceptará la historia de usuario está identificada
