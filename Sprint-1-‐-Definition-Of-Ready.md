@@ -1,4 +1,4 @@
-- El ASR está escrito en el formato correcto ("Yo como <fuente>, dado que <ambiente>, cuando <estímulo>, quiero <respuesta>. Esto debe suceder en <medida de respuesta>.")​
+- El ASR está escrito en el formato correcto ("Yo como \<_fuente_\>, dado que \<_ambiente_\>, cuando \<_estímulo_\>, quiero \<_respuesta_\>. Esto debe suceder en <_medida de respuesta_>.")​
 - La historia debe estar estimada por el equipo​
 - El equipo debe tener claro como funcionaría la característica​
 - La historia fue validada usando el modelo INVEST​
