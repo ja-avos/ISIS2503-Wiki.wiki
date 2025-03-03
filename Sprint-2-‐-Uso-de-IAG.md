@@ -17,7 +17,7 @@ Sí, el equipo usó IAG en el desarrollo del experimento.
 - GitHub Copilot: Es una herramienta de IAG que ayuda a autocompletar funciones de código a partir de "prompts" o especificaciones.
 
 ## Secciones intervenidas
-**¿En qué partes del experimento se usó la IAG?
+**¿En qué partes del experimento se usó la IAG?**
 - Diseño de experimento. Argumentación de tecnologías y alternativas.
 - Implementación: Corrección de errores y redacción de código. Componentes A, B y C.
 - Análisis de resultados: Explicación más a fondo de los resultados.
