@@ -1,0 +1,7 @@
+- El proyecto se compiló sin errores​.
+- Las pruebas unitarias corrieron exitosamente​.
+- La característica fue aprobada por el diseñador​.
+- La característica fue aprobada por el Product Owner​.
+- La característica se probó contra los criterios de aceptación​.
+- La característica fue documentada​.
+- Se hizo revisión par del código implementado.
