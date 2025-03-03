@@ -4,6 +4,6 @@
 
     ...
 
-    15\. [ASR15 - \<Atributo de Calidad\> - <Título del ASR>](#)
+  15\. [ASR15 - \<Atributo de Calidad\> - <Título del ASR>](#)
 
 **Nota:** Cada ASR está enlazado con el registro en el tablero de seguimiento.
