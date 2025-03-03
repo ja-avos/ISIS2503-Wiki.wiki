@@ -9,6 +9,7 @@
 
 ## Reconocimiento de uso de IAG
 **Durante el experimento de latencia, ¿se hizo uso de IAG?**
+
 Sí, el equipo usó IAG en el desarrollo del experimento.
 
 ## Herramientas usadas
@@ -24,6 +25,7 @@ Sí, el equipo usó IAG en el desarrollo del experimento.
 
 ## Calidad de los resultados
 **¿Qué calidad tenían los resultados de la IAG?**
+
 En general, los resultados cumplían con los estándares del equipo.
 - Para la documentación, la calidad de redacción fue más que suficiente.
 - Para el código, los resultados no siempre compilaban/ejecutaban pero servían de guía.
@@ -31,4 +33,5 @@ En general, los resultados cumplían con los estándares del equipo.
 
 ## Intervención humana
 **¿Los resultados de la IAG se integraron sin modificación o el equipo debió intervenirlos?**
+
 El equipo mejoró los resultados para la mayoría de usos. Esto porque la IAG no tenía todo el contexto suficiente para que los entregables cumplieran su objetivo. Algunas cosas si se utilizaron tal y como la herramienta las entregaba como algunas descripciones en la documentación.
