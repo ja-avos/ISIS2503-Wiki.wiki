@@ -1,4 +1,4 @@
-## Índice
+## Contenido
 1. Vista de contexto
 2. Vista de información
 3. Vista funcional
