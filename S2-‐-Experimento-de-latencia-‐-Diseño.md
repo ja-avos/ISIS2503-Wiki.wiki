@@ -51,7 +51,7 @@
 </thead>
 <tbody>
 <tr>
-<th>Nombre de estilo</th>
+<td>Nombre de estilo</th>
 <td>Razones del uso de este estilo.</td>
 <td>Descripción de las ventajas y desventajas de este estilo relacionado con los ASRs vinculados al experimento.</td>
 </tr>
@@ -69,7 +69,7 @@
 </thead>
 <tbody>
 <tr>
-<th>Nombre de táctica o patrón</th>
+<td>Nombre de táctica o patrón</th>
 <td>Descripción de la táctica o patrón.</td>
 <td>Ventajas y desventajas de usar esta táctica o patrón.</td>
 </tr>
@@ -87,7 +87,7 @@
 </thead>
 <tbody>
 <tr>
-<th>Nombre de la tecnología</th>
+<td>Nombre de la tecnología</th>
 <td>Descripción de la tecnología.</td>
 <td>Enumera otras tecnologías alternativas.</td>
 </tr>
