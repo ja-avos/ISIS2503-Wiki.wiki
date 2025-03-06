@@ -11,31 +11,31 @@
 <tbody>
 <tr>
 <th>Título del experimento</th>
-<td>Holaaa</td>
+<td>Algo que identifica al experimento de forma única</td>
 </tr>
 <tr>
 <th>ASRs involucrados</th>
-<td>Holaaa</td>
+<td>Enuncia los ASRs que se buscan observar en el experimento​</td>
 </tr>
 <tr>
 <th>Propósito del experimento</th>
-<td>Holaaa</td>
+<td>En este curso el propósito los experimentos de sprint es evaluar si el diseño planteado satisface los ASRs del sprint o no</td>
 </tr>
 <tr>
 <th>Resultados esperados</th>
-<td>Holaaa</td>
+<td>Describe las salidas (métricas) que los arquitectos esperan tener, por ejemplo, latencia, rendimiento, disponibilidad, ataques rechazados, etc.</td>
 </tr>
 <tr>
 <th>Infraestructura computacional requerida</th>
-<td>Holaaa</td>
+<td>Listado de la infraestructura computacional requerida en el experimento y descripción​</td>
 </tr>
 <tr>
 <th>Descripción del experimento</th>
-<td>Holaaa</td>
+<td>Describe el experimento, incluyendo el software que será escrito, las pruebas que se llevarán a cabo y cómo las métricas serán colectadas</td>
 </tr>
 <tr>
 <th>Plan de uso de IAG</th>
-<td>Holaaa</td>
+<td>Decide si usará herramientas de IAG en la implementación de su experimento. Si sí describe cómo planea usarlas.</td>
 </tr>
 </tbody>
 </table>
@@ -51,9 +51,9 @@
 </thead>
 <tbody>
 <tr>
-<th>Estilo</th>
-<td>Razones</td>
-<td>Pros y cons</td>
+<th>Nombre de estilo</th>
+<td>Razones del uso de este estilo.</td>
+<td>Descripción de las ventajas y desventajas de este estilo relacionado con los ASRs vinculados al experimento.</td>
 </tr>
 </tbody>
 </table>
@@ -69,9 +69,9 @@
 </thead>
 <tbody>
 <tr>
-<th>Táctica o patrón</th>
-<td>Descripción</td>
-<td>Pros y cons</td>
+<th>Nombre de táctica o patrón</th>
+<td>Descripción de la táctica o patrón.</td>
+<td>Ventajas y desventajas de usar esta táctica o patrón.</td>
 </tr>
 </tbody>
 </table>
@@ -87,9 +87,9 @@
 </thead>
 <tbody>
 <tr>
-<th>Tecnología A</th>
-<td>Descripción de la tecnología A</td>
-<td>Tecnología B, tecnología C y tecnología D.</td>
+<th>Nombre de la tecnología</th>
+<td>Descripción de la tecnología.</td>
+<td>Enumera otras tecnologías alternativas.</td>
 </tr>
 </tbody>
 </table>
