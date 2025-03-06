@@ -2,6 +2,7 @@
 
 ## Contenido
 1. [Especificación del experimento](#especificación)
+2. Elementos de arquitectura
 2. [Estilos de arquitectura](#estilos-de-arquitectura)
 3. [Tácticas/patrones de arquitectura](#tácticas-y-patrones-de-arquitectura)
 4. [Tecnologías y argumentación](#tecnologías-y-argumentación)
