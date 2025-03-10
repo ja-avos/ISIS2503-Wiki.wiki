@@ -1,11 +1,10 @@
 # WiKi Niido
 
 ## Home
-- [Nombre de equipo](Home/Nombre-de-equipo.md)
-- [Nombre de proyecto](Home/Nombre-de-proyecto.md)
-- [Integrantes](Home/Integrantes.md)
-- [Reglas de funcionamiento](Home/Reglas-de-funcionamiento.md)
-- [Índice](Home/Indice.md)
+- [Integrantes](/#integrantes)
+- [Reglas de funcionamiento](/#reglas-de-funcionamiento)
+- [Índice](/#indice)
+
 
 ## Sprints
 ### Lista de lideres por sprint
