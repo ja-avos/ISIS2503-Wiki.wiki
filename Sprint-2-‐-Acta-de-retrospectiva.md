@@ -22,7 +22,6 @@ Tras revisar la estrella de mar, se identificaron fortalezas y oportunidades de 
 
 Se adjunta la captura de pantalla de la estrella de mar en la Wiki.
 
----
 
 ## Alcance del Sprint 3
 El Sprint 3 se enfocará en:
