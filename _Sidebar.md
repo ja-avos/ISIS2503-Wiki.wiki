@@ -18,8 +18,8 @@
 
 - [Sprint 2](Sprint-2)
     - [Experimento de Latencia](Sprint-2-‐-Experimento-de-latencia)
-        - [Diseño de experimento](S2---Experimento-de-Latencia---Diseño)
-        - [Implementación](S2---Experimento-de-Latencia---Implementación)
+        - [Diseño de experimento](S2-‐-Experimento-de-latencia-‐-Diseño)
+        - [Implementación](S2-‐-Experimento-de-latencia-‐-Implementación)
     - [Experimento de Escalabilidad](Sprint-2-‐-Experimento-de-escalabilidad)
     - [Acta de seguimiento intermedio](Sprint-2---Acta-de-seguimiento)
     - [Acta de retrospectiva](Sprint-2---Acta-de-retrospectiva)
