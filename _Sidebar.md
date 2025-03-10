@@ -1,9 +1,9 @@
 # WiKi Niido
 
 ## Home
-- [Integrantes](/#integrantes)
-- [Reglas de funcionamiento](/#reglas-de-funcionamiento)
-- [Índice](/#indice)
+- [Integrantes](./#integrantes)
+- [Reglas de funcionamiento](./#reglas-de-funcionamiento)
+- [Índice](./#indice)
 
 
 ## Sprints
