@@ -7,24 +7,14 @@
 
 
 ## Sprints
-### Lista de lideres por sprint
-- [Sprint 1](Sprints/Sprint-1.md)
-    - [Backlog de arquitectura](Sprints/Sprint-1/Backlog-de-arquitectura.md)
-    - [Motivadores](Sprints/Sprint-1/Motivadores.md)
-        - [Lista de motivadores](Sprints/Sprint-1/Motivadores/Lista-de-motivadores.md)
-    - [Restricciones](Sprints/Sprint-1/Restricciones.md)
-        - [Lista de restricciones de negocio](Sprints/Sprint-1/Restricciones/Lista-de-restricciones-de-negocio.md)
-        - [Lista de restricciones de tecnología](Sprints/Sprint-1/Restricciones/Lista-de-restricciones-de-tecnologia.md)
-    - [Vistas de arquitecturas generales](Sprints/Sprint-1/Vistas-de-arquitecturas-generales.md)
-        - [Vista de contexto](Sprints/Sprint-1/Vistas-de-arquitecturas-generales/Vista-de-contexto.md)
-        - [Vista de información (diagrama de dominio)](Sprints/Sprint-1/Vistas-de-arquitecturas-generales/Vista-de-informacion.md)
-        - [Vista funcional (diagrama de componentes)](Sprints/Sprint-1/Vistas-de-arquitecturas-generales/Vista-funcional.md)
-        - [Vista de despliegue](Sprints/Sprint-1/Vistas-de-arquitecturas-generales/Vista-de-despliegue.md)
-    - [DoR](Sprints/Sprint-1/DoR.md)
-        - [Lista de definition of ready del equipo](Sprints/Sprint-1/DoR/Lista-de-definition-of-ready.md)
-    - [DoD](Sprints/Sprint-1/DoD.md)
-        - [Lista de definition of done del equipo](Sprints/Sprint-1/DoD/Lista-de-definition-of-done.md)
-    - [Acta de retrospectiva](Sprints/Sprint-1/Acta-de-retrospectiva.md)
+- [Sprint 1](./Sprint-1)
+    * [Backlog de arquitectura](Sprint-1-‐-Backlog-de-arquitectura)
+    * [Motivadores](Sprint-1-‐-Motivadores)
+    * [Restricciones](Sprint-1-‐-Restricciones)
+    * [Vistas de arquitecturas generales](Sprint-1-‐-Vistas-de-arquitectura)
+    * [DoR](Sprint-1-‐-Definition-Of-Ready)
+    * [DoD](Sprint-1-‐-Definition-Of-Done)
+    * [Acta de retrospectiva](Sprint-1-‐-Restrospectiva)
 
 - [Sprint 2](Sprints/Sprint-2.md)
     - [Experimento de Latencia](Sprints/Sprint-2/Experimento-de-Latencia.md)
