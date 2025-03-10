@@ -45,6 +45,15 @@ Yo como Demandante Persona Natural, dado que el sistema esté funcionando correc
 </tbody>
 </table>
 
+## Elementos de arquitectura
+### Diagrama de componentes
+En esta sección se debe cargar la imagen del diagrama de componentes para el experimento. Se tiene la posibilidad de incluir 2 diagramas de componentes: uno específico para el experimento y uno global.
+
+### Diagrama de despliegue
+En esta sección se debe cargar la imagen del diagrama de despliegue para el experimento. Se tiene la posibilidad de incluir 2 diagramas de despliegue: uno específico para el experimento y uno global.
+
+**Nota:** Es importante que los diagramas reflejen las decisiones de diseño tomadas.
+
 ## Estilos de arquitectura
 <table>
 <thead>
