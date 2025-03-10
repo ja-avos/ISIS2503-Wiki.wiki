@@ -1,0 +1,1 @@
+Esta sección debe tener las mismas secciones que [Experimento de Latencia](Sprint-2---Experimento-de-Latencia)
