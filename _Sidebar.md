@@ -20,7 +20,7 @@
     - [Experimento de Latencia](Sprint-2---Experimento-de-Latencia)
         - [Diseño de experimento](S2---Experimento-de-Latencia---Diseño)
         - [Implementación](S2---Experimento-de-Latencia---Implementación)
-    - [Experimento de Escalabilidad](Sprints/Sprint-2/Experimento-de-Escalabilidad.md)
+    - [Experimento de Escalabilidad](Sprint-2---Experimento-de-Escalabilidad)
     - [Acta de seguimiento intermedio](Sprint-2---Acta-de-seguimiento)
     - [Acta de retrospectiva](Sprint-2---Acta-de-retrospectiva)
     - [Uso de IAG](Sprint-2---Uso-de-IAG)
